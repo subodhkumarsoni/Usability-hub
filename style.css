@@ -1,0 +1,465 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    color: #183b56;
+    background: #ffffff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.top-banner {
+    width: 100%;
+    background-color: #e74694;
+    color: ghostwhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 20px;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.navbar-flex {
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.space1 {
+    flex: 0 0 auto;
+    width: 180px;
+    min-height: 95px;
+}
+
+.usability-logo {
+    background-image: url("images/usabilitylogo.jpeg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left center;
+}
+
+.space2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.space2 a {
+    font-size: 16px;
+    color: #183b56;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-outline {
+    border: 1px solid #2294ed;
+    background: transparent;
+    color: #183b56;
+}
+
+.btn-primary {
+    border: 0;
+    background: #2294ed;
+    color: white;
+}
+
+.btn-secondary {
+    border: 1px solid #183b56;
+    background: transparent;
+    color: #183b56;
+}
+
+.btn:hover {
+    opacity: 0.92;
+}
+
+.hero-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    margin: 65px 20px 0;
+}
+
+.sec {
+    flex: 1 1 320px;
+    max-width: 600px;
+    min-height: 500px;
+}
+
+.section1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    gap: 24px;
+}
+
+.section1 h1 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+.section1 p {
+    max-width: 560px;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #183b56;
+}
+
+.section2 {
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 500px;
+    width: 100%;
+}
+
+.image-hero {
+    background-image: url("images/asset 2.jpeg");
+}
+
+.para {
+    padding: 30px 20px 0;
+    text-align: center;
+}
+
+.para p {
+    font-size: 1rem;
+    max-width: 760px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.feature-intro {
+    padding: 40px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+}
+
+.feature-intro h2 {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+.logo-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    padding: 40px 20px;
+}
+
+.logo {
+    flex: 1 1 120px;
+    min-width: 120px;
+    height: 80px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.logo1 { background-image: url("images/asset 3.png"); }
+.logo2 { background-image: url("images/asset 4.png"); }
+.logo3 { background-image: url("images/asset 5.png"); }
+.logo4 { background-image: url("images/asset 6.png"); }
+.logo5 { background-image: url("images/asset 7.png"); }
+.logo6 { background-image: url("images/asset 8.svg"); }
+.logo7 { background-image: url("images/asset 9.png"); }
+
+.icon-section,
+.icon-section2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+.icon {
+    flex: 1 1 320px;
+    max-width: 360px;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 24px;
+    border-radius: 20px;
+    background: #fafafa;
+    border: 1px solid #eef5ff;
+}
+
+.icon img {
+    width: 80px;
+    height: auto;
+}
+
+.icon h2 {
+    font-size: 1.1rem;
+    margin: 0;
+    text-transform: capitalize;
+}
+
+.icon p {
+    text-align: center;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #183b56;
+}
+
+.figure-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.figure {
+    flex: 1 1 320px;
+    max-width: 560px;
+    min-height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.figure1 img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 18px;
+}
+
+.figure2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    padding: 20px;
+}
+
+.figure2 h4 {
+    margin: 0;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.figure2 h3 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.figure2 p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.bold {
+    padding: 40px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+}
+
+.end-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.end {
+    flex: 1 1 260px;
+    max-width: 320px;
+    min-height: 300px;
+    color: white;
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+    border-radius: 18px;
+    background-size: cover;
+    background-position: center;
+}
+
+.end p {
+    font-size: 1.05rem;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.end1 { background-image: url("images/tree.image4_jpeg.jpg"); }
+.end2 { background-image: url("images/open.bookimg_jpeg.jpeg"); }
+.end3 { background-image: url("images/cinema.hall_jpeg.jpg"); }
+.end4 { background-image: url("images/jewellery image.jpeg"); }
+
+.cta-section {
+    background: #183b56;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.cta-content h1 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    color: white;
+    margin-bottom: 16px;
+}
+
+.cta-content p {
+    font-size: 1rem;
+    color: #cbdcea;
+    margin-bottom: 24px;
+}
+
+.cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #2294ed;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.cta-btn:hover {
+    background: #1d7fd8;
+}
+
+.footer {
+    background: #eef5ff;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.footer-logo {
+    min-width: 180px;
+    min-height: 80px;
+    background-image: url("images/usabilitylogo.jpeg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left center;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 160px;
+}
+
+.footer-column h3 {
+    font-size: 18px;
+    color: #222;
+    margin: 0;
+}
+
+.footer-column a {
+    color: #555;
+    font-size: 15px;
+}
+
+.footer-column a:hover {
+    color: #2294ed;
+}
+
+@media (max-width: 900px) {
+    .navbar-flex {
+        justify-content: space-between;
+    }
+
+    .hero-section {
+        margin-top: 40px;
+    }
+
+    .logo {
+        min-width: 140px;
+    }
+
+    .icon {
+        min-height: 320px;
+    }
+}
+
+@media (max-width: 680px) {
+    .navbar-flex {
+        padding: 16px 14px;
+        justify-content: center;
+    }
+
+    .space2 {
+        justify-content: center;
+    }
+
+    .section1 h1 {
+        font-size: 2.5rem;
+    }
+
+    .section1 p,
+    .figure2 p,
+    .para p {
+        font-size: 0.95rem;
+    }
+
+    .section2,
+    .figure,
+    .icon,
+    .end {
+        max-width: 100%;
+    }
+
+    .figure-section,
+    .end-section,
+    .icon-section,
+    .icon-section2 {
+        padding: 16px 12px;
+    }
+
+    .footer {
+        padding: 30px 16px;
+    }
+}
